@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+work/
+outputs/
+checkpoints/
+*.pt
+*.ckpt
+*.safetensors
+*.zip
+*.tar*
+config/paths.yaml
+.DS_Store

@@ -1,0 +1,40 @@
+{
+  "submission_archive": {
+    "n_entries": 400,
+    "zip_bytes": 11778620,
+    "sha256": "09737034544224a1894b7f8dbc4c827fe64297239caab04e8d2a2a7672495fb2",
+    "flat_root_pdb_het_lig": true
+  },
+  "five_gate_verification": {
+    "gate1_structure_validation_errors": 0,
+    "gate2_canonical_pdb_format": 400,
+    "gate2_ligand_bond_topology_obk": 400,
+    "gate2_posebusters_dock": 400,
+    "gate2_posebusters_identity": 400,
+    "gate2_rdkit_inchi_stereo": 400,
+    "gate2_allh_cip_stereo": 400,
+    "gate2_clash_free_2p0_A": 400,
+    "gate2_detached_heavy_atoms": 0,
+    "gate2_global_min_interchain_dist_A": 2.3674,
+    "gate2_refined_min_interchain_dist_A": 2.4798,
+    "gate3_round_trip_max_rmsd_A": 0.0,
+    "gate4_refined_canonical_214res": true,
+    "gate5_exact_400_root_pdb_het_lig": true
+  },
+  "refinement_acceptance_guards": {
+    "max_anchor_displacement_A": 0.75,
+    "min_delta_contacts_4A": -2,
+    "min_delta_polar_contacts_3p5A": 0,
+    "min_delta_lddt_lp_top5": -0.005,
+    "max_pocket_ca_rmsd_A": 0.35,
+    "min_interchain_dist_A": 2.2,
+    "trp50_rotamer_preserved": true
+  },
+  "dataset_summary": {
+    "total_targets": 400,
+    "drugs": 327,
+    "fragments": 73,
+    "canonical_214_residue_receptors": 398,
+    "sdedit_refined_poses": 372
+  }
+}

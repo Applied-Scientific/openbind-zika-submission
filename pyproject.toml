@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openbind-zika-submission"
+version = "1.0.0"
+description = "Reproducible inference, cross-backbone representation fusion, physics adjudication, and verification pipeline for OpenBind Blind Challenge 1 (Zika NS2B-NS3 Protease)."
+authors = [
+    { name = "Yiwen Wang", email = "y@rhizome-research.com" },
+    { name = "Xhuliano Brace", email = "x@rhizome-research.com" },
+    { name = "Ethan Tran", email = "ethan@rhizome-research.com" },
+]
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scipy>=1.11",
+    "pyyaml>=6.0",
+    "gemmi>=0.7",
+    "rdkit>=2024.3",
+    "posebusters>=0.6",
+    "biopython>=1.81",
+]
+
+[project.optional-dependencies]
+# External co-folding, MLIP, and molecular mechanics runtimes are typically installed
+# in isolated virtual/conda environments configured via config/paths.yaml:
+#   - Protenix (protenix>=2.0.0, torch>=2.2)
+#   - OpenDDE v2 (opendde, torch>=2.2)
+#   - Boltz-2 (boltz>=2.2.1, torch>=2.2)
+#   - ESMFold2.1 (esm, torch>=2.2)
+#   - OpenFold3 (openfold3>=0.5.1, torch>=2.2, optional)
+#   - OpenMM (openmm>=8.1, openmmforcefields)
+#   - Orb-v3-omol (orb-models>=0.7.0, torch>=2.2)
+#   - SO3LR (so3lr>=0.1.0, jax)
+torch = [
+    "torch>=2.2",
+]
+logging = [
+    "loguru>=0.7",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

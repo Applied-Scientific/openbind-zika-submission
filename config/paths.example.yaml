@@ -1,0 +1,31 @@
+# Local path configuration template.
+# Copy to config/paths.yaml (git-ignored) and adjust paths for your machine,
+# or pass --config <file> (or set the ZIKA_CONFIG environment variable).
+
+data_dir: "data"
+work_dir: "work"
+templates_dir: "work/templates_closed"
+
+# External open-weight checkpoints (downloaded separately from upstream repos)
+# and locally trained artifacts (reproduced with src/refine/train_pairmaps.py
+# and src/generate/train_boltz2_lora.py).
+checkpoints:
+  protenix: "checkpoints/protenix_base_20250630_v1.0.0.pt"
+  opendde_v2: "checkpoints/opendde_v2.pt"
+  boltz2: "checkpoints/boltz2_conf.ckpt"
+  esmfold21: "checkpoints/esmfold21_cutoff2025"
+  openfold3: "checkpoints/of3-ob-2025-06-30-174k.pt"          # optional (1/400 pre-refinement anchor)
+  boltz2_lora: "work/train/boltz2_lora/lora_best_ema.pt"      # optional (built via train_boltz2_lora.py)
+  pairmap_protenix: "work/refine/pairmaps/best_protenix_to_opendde.pt"  # built via train_pairmaps.py
+  pairmap_boltz2: "work/refine/pairmaps/best_boltz2_to_opendde.pt"      # built via train_pairmaps.py
+
+# Python executables for each isolated runtime environment (or plain "python3").
+envs:
+  protenix_python: "python3"
+  opendde_python: "python3"
+  boltz2_python: "python3"
+  esmfold_python: "python3"
+  openfold3_python: "python3"
+  openmm_python: "python3"
+  orbmol_python: "python3"
+  so3lr_python: "python3"
