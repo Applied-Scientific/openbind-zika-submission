@@ -2,7 +2,7 @@
 
 Code and public inputs for our final submission (`avocado-toast`) to OpenBind Blind Challenge 1, predicting 3D bound complexes for 400 blinded ligands against Zika virus NS2B-NS3 protease.
 
-On the public leaderboard (200 compounds), this pipeline scores 158/200 passing (79.0%), 200/200 PoseBusters valid, mean BiSyRMSD 1.379 A, LDDT-PLI 0.874, and LDDT-LP 0.983. All inputs, templates, and pretrained weights are public.
+On the [final OpenBind leaderboard](https://openbind.uk/news/wrapping-up-the-first-openbind-blind-challenge-the-final-zika-ns2b-ns3-leaderboard/), avocado-toast came in second with a success rate of **320/400 (80.00%)**.
 
 ## Structure
 
